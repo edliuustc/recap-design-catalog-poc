@@ -577,27 +577,27 @@ class CatalogValidationTests(unittest.TestCase):
         self._git(root, "commit", "--allow-empty", "-m", "tip")
         shutil.copytree(
             root / "catalog/releases/v003",
-            root / "catalog/releases/v005",
+            root / "catalog/releases/v099",
         )
-        manifest_path = root / "catalog/releases/v005/manifest.json"
+        manifest_path = root / "catalog/releases/v099/manifest.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        manifest["id"] = "v005"
+        manifest["id"] = "v099"
         write_json(manifest_path, manifest)
         pointer_path = root / "catalog/current.json"
         write_json(
             pointer_path,
             {
                 "schemaVersion": "recap-catalog-pointer/1.0",
-                "current": "v005",
+                "current": "v099",
                 "previous": "v004",
             },
         )
         response_path = root / "examples/summit-readiness-response.json"
         response = json.loads(response_path.read_text(encoding="utf-8"))
-        response["release"] = "v005"
+        response["release"] = "v099"
         write_json(response_path, response)
         summary = self.validator.validate_repository(root, base_ref="HEAD")
-        self.assertEqual("v005", summary["release"])
+        self.assertEqual("v099", summary["release"])
         invalid = json.loads(pointer_path.read_text(encoding="utf-8"))
         invalid["previous"] = "v001"
         write_json(pointer_path, invalid)

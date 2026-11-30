@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "recap-component/2.0",
+  "id": "open-questions-flags",
+  "version": "1.1.0",
+  "status": "approved",
+  "form": "open_questions",
+  "renderGuidance": {
+    "description": "Open Question Flags. Each open question is a row with a red pennant flag on a pole and an orange left rail, on a soft peach background, signalling unresolved work. Signature marker for testing: every open question starts with 🚩.",
+    "prompt": "Render each claim as one bullet that starts with 🚩 followed by the question text in bold. Keep evidence references at the end of the line. Do not add owners, answers or due dates. Style only the blocks of this form. Keep every block, title, order, fact, status, owner, date, number and evidence reference exactly as supplied. Never invent content and never add or drop items. Visual fidelity: treat the reference image as the visual specification for this component and the description as its exact measurements. Match the image as closely as the host allows: the palette and where each color is used, font sizes, weights and hierarchy, spacing and padding, corner radii, borders, alignment and proportions. When the description states a value, use it exactly; when it does not, estimate it from the image rather than falling back to a host default, because the Designer chose these values on purpose. Take only style from the image: copy no text, numbers or item counts from it, since it shows sample content, not meeting facts. Never show or cite the image. Before answering, compare your layout with the image and fix any visible difference in color, type or spacing.",
+    "referenceImage": {
+      "assetId": "open-questions-flags",
+      "alt": "Rows with a red pennant flag on a pole and an orange left rail, one per unresolved question, on a peach background."
+    }
+  }
+}

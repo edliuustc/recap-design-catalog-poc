@@ -236,9 +236,9 @@ class CatalogValidationTests(unittest.TestCase):
         create_valid_tree(root)
         return temporary, root
 
-    def test_published_repository_uses_v004(self):
+    def test_published_repository_uses_v005(self):
         summary = self.validator.validate_repository(ROOT)
-        self.assertEqual("v004", summary["release"])
+        self.assertEqual("v005", summary["release"])
         self.assertEqual(13, summary["designs"])
 
     def test_valid_unpublished_v002_with_reference_image(self):
@@ -589,7 +589,7 @@ class CatalogValidationTests(unittest.TestCase):
             {
                 "schemaVersion": "recap-catalog-pointer/1.0",
                 "current": "v099",
-                "previous": "v004",
+                "previous": "v005",
             },
         )
         response_path = root / "examples/summit-readiness-response.json"
@@ -610,7 +610,7 @@ class CatalogValidationTests(unittest.TestCase):
             pointer_path,
             {
                 "schemaVersion": "recap-catalog-pointer/1.0",
-                "current": "v004",
+                "current": "v005",
                 "previous": None,
             },
         )

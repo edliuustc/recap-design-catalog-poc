@@ -4,18 +4,18 @@
   "status": "approved",
   "components": [
     {
-      "id": "decision-verdict-ledger",
-      "path": "components/decision-verdict-ledger/component.json",
-      "sha256": "4760f9c650ccb54ac9ebff3c257c99d07a4880a067518baf38710820f5740596",
+      "id": "opening-takeaway",
+      "path": "components/opening-takeaway/component.json",
+      "sha256": "85ff44b8032aabcf5faa59ac37f00b30f073d35decfcf81c016c99314a21f75c",
       "assets": [
         {
-          "id": "decision-verdict-ledger",
-          "path": "assets/decision-verdict-ledger.png",
-          "sha256": "a7388f86d1d2d4b0d9948eb138afe3eae94ec229748ab170a4aeb6844e8c88d1",
+          "id": "opening-variations",
+          "path": "assets/opening-variations.png",
+          "sha256": "723bedc95608a84fa871bff3219ce8a21f01ae746a92e83add5c8904e5e6d977",
           "mimeType": "image/png",
-          "byteLength": 18858,
-          "width": 960,
-          "height": 600
+          "byteLength": 190926,
+          "width": 956,
+          "height": 1599
         }
       ]
     },
@@ -100,18 +100,18 @@
       ]
     },
     {
-      "id": "set-tile-grid",
-      "path": "components/set-tile-grid/component.json",
-      "sha256": "514f6c9a95629568c0d903109df410ba25858947f59de321a8000c30d9e90c1d",
+      "id": "perspectives-person-cards",
+      "path": "components/perspectives-person-cards/component.json",
+      "sha256": "8a1bfcbeca5d138befb2abbaece0640e58243cfebd488a87aeccd95ac6a078c7",
       "assets": [
         {
-          "id": "set-tile-grid",
-          "path": "assets/set-tile-grid.png",
-          "sha256": "c37747c2deaabd7986d15b5e2646ffabfbc1a9c1de3c5f3b9da9f71c7d948e69",
+          "id": "perspectives-variations",
+          "path": "assets/perspectives-variations.png",
+          "sha256": "9919d39a74035210ea32b6e624e4650311d3b5ede87ae7a3f213413f6adcafdf",
           "mimeType": "image/png",
-          "byteLength": 12454,
-          "width": 960,
-          "height": 600
+          "byteLength": 165848,
+          "width": 1348,
+          "height": 1278
         }
       ]
     },
@@ -132,18 +132,18 @@
       ]
     },
     {
-      "id": "metrics-kpi-tiles",
-      "path": "components/metrics-kpi-tiles/component.json",
-      "sha256": "5d1e411c9f576b4c6be1cc831bed6427fba8b6466e0c5adb1d75fe3962b7f98e",
+      "id": "key-facts-tiles",
+      "path": "components/key-facts-tiles/component.json",
+      "sha256": "9b29de874d5e59509d902eda36c47d625b9e13a2c6ef8568a8c99a2cbdf6d8d6",
       "assets": [
         {
-          "id": "metrics-kpi-tiles",
-          "path": "assets/metrics-kpi-tiles.png",
-          "sha256": "8c131a2b3d99990be389f70553712ffa7873c4ca50f638b66dcc1da146bc95a5",
+          "id": "key-facts-variations",
+          "path": "assets/key-facts-variations.png",
+          "sha256": "76b95659b5cb88bc25d7bed7611452bd3bf254f899ab722bb4417f53dd31f287",
           "mimeType": "image/png",
-          "byteLength": 14987,
-          "width": 960,
-          "height": 600
+          "byteLength": 77343,
+          "width": 1348,
+          "height": 1081
         }
       ]
     },

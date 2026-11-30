@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "recap-design-release/2.0",
+  "id": "v006",
+  "status": "approved",
+  "components": [
+    {
+      "id": "opening-takeaway",
+      "path": "components/opening-takeaway/component.json",
+      "sha256": "3643b3a0e16d8bac3d7c09bfba874021dc0497309d5aef6b8d9806ba24295c33",
+      "assets": [
+        {
+          "id": "opening-variations",
+          "path": "assets/opening-variations.png",
+          "sha256": "723bedc95608a84fa871bff3219ce8a21f01ae746a92e83add5c8904e5e6d977",
+          "mimeType": "image/png",
+          "byteLength": 190926,
+          "width": 956,
+          "height": 1599
+        }
+      ]
+    },
+    {
+      "id": "comparison-option-scorecards",
+      "path": "components/comparison-option-scorecards/component.json",
+      "sha256": "a192fa5ba841a0b7290a820cd34e78b9fc469cb64990378b6de6aaa4b62d422c",
+      "assets": [
+        {
+          "id": "comparison-option-scorecards",
+          "path": "assets/comparison-option-scorecards.png",
+          "sha256": "48f9c8a5e281be24d0b72a1136402f09c39163dc55a6db10b156d35e4c970056",
+          "mimeType": "image/png",
+          "byteLength": 21535,
+          "width": 960,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "ideation-sticky-wall",
+      "path": "components/ideation-sticky-wall/component.json",
+      "sha256": "f4bcc3e1aaab9c8222c0183cda7de591a3a633e8e7bcabaa78a5b079e359d797",
+      "assets": [
+        {
+          "id": "ideation-sticky-wall",
+          "path": "assets/ideation-sticky-wall.png",
+          "sha256": "a373d113f882e38371d054d2acd92989fc3af7955b4b446d3df8d6dd72b2db4e",
+          "mimeType": "image/png",
+          "byteLength": 14479,
+          "width": 960,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "sequence-stage-rail",
+      "path": "components/sequence-stage-rail/component.json",
+      "sha256": "c4d9b8ae059f6ac476cdb960f2071497fea9697faffbdca4ff8bf4465ebea7aa",
+      "assets": [
+        {
+          "id": "sequence-variations",
+          "path": "assets/sequence-variations.png",
+          "sha256": "94e8a10791906170066e4461198ebdcb7a4343e2c17f59af9a809b15e66bedbe",
+          "mimeType": "image/png",
+          "byteLength": 189741,
+          "width": 957,
+          "height": 1701
+        }
+      ]
+    },
+    {
+      "id": "tasks-owner-swimlanes",
+      "path": "components/tasks-owner-swimlanes/component.json",
+      "sha256": "cc21d9f302edf42ccc1f347ee16e5c27d413c9567d048f9b9285be669529defb",
+      "assets": [
+        {
+          "id": "tasks-owner-swimlanes",
+          "path": "assets/tasks-owner-swimlanes.png",
+          "sha256": "ae59831bf327811a44bbd0e55a93ebcd9a703e1b1b7c76ef0a7e7f68e1e3e93f",
+          "mimeType": "image/png",
+          "byteLength": 16104,
+          "width": 960,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "status-traffic-lights",
+      "path": "components/status-traffic-lights/component.json",
+      "sha256": "f9eb1ac2a86e7959815e1ad983a7c23d30bd49f4b679d2a9c72740a45da6612e",
+      "assets": [
+        {
+          "id": "status-traffic-lights",
+          "path": "assets/status-traffic-lights.png",
+          "sha256": "d8141c90faaa724b69c82d0d0b3a09377137edb03aa1955f45b0091bcc70ee1c",
+          "mimeType": "image/png",
+          "byteLength": 20086,
+          "width": 960,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "perspectives-person-cards",
+      "path": "components/perspectives-person-cards/component.json",
+      "sha256": "534a27828604df4aaefe2ac671c2d7e5605c40004c99b2bbf90f02e9d24b6463",
+      "assets": [
+        {
+          "id": "perspectives-variations",
+          "path": "assets/perspectives-variations.png",
+          "sha256": "9919d39a74035210ea32b6e624e4650311d3b5ede87ae7a3f213413f6adcafdf",
+          "mimeType": "image/png",
+          "byteLength": 165848,
+          "width": 1348,
+          "height": 1278
+        }
+      ]
+    },
+    {
+      "id": "findings-research-board",
+      "path": "components/findings-research-board/component.json",
+      "sha256": "3dc4f306cf829968f3730b2f9ffc9417e1e3009784560926007c7df2284a71cd",
+      "assets": [
+        {
+          "id": "findings-research-board",
+          "path": "assets/findings-research-board.png",
+          "sha256": "bfddfac1c43625e5c458c1032ab6805e007d51ce8178808e335ec861936edb96",
+          "mimeType": "image/png",
+          "byteLength": 16136,
+          "width": 960,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "key-facts-tiles",
+      "path": "components/key-facts-tiles/component.json",
+      "sha256": "9cc4f25d442490d3c77ad6119f1b479c07ede460b4f7845fd9140be37689d6fe",
+      "assets": [
+        {
+          "id": "key-facts-variations",
+          "path": "assets/key-facts-variations.png",
+          "sha256": "76b95659b5cb88bc25d7bed7611452bd3bf254f899ab722bb4417f53dd31f287",
+          "mimeType": "image/png",
+          "byteLength": 77343,
+          "width": 1348,
+          "height": 1081
+        }
+      ]
+    },
+    {
+      "id": "route-arrow-ribbons",
+      "path": "components/route-arrow-ribbons/component.json",
+      "sha256": "ae3758f2e46a35b76e7d54a5427a0cee5361ea9aa7596320922121d4ea8ce229",
+      "assets": [
+        {
+          "id": "route-arrow-ribbons",
+          "path": "assets/route-arrow-ribbons.png",
+          "sha256": "db89a676e4e444098ef5e8045ed77c9431a35a7b692b70dd65e14f722103d161",
+          "mimeType": "image/png",
+          "byteLength": 11922,
+          "width": 960,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "qa-chat-bubbles",
+      "path": "components/qa-chat-bubbles/component.json",
+      "sha256": "76e4d256a4a07d142f42b7a41a734d1048fd3bd6dcbecd813a997d97f495f2ae",
+      "assets": [
+        {
+          "id": "qa-chat-bubbles",
+          "path": "assets/qa-chat-bubbles.png",
+          "sha256": "843c1e58d38b1ecfb6e616a4cf0d238cb8f2a7a20ade26b8e37e916cebfcc05a",
+          "mimeType": "image/png",
+          "byteLength": 13980,
+          "width": 960,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "open-questions-flags",
+      "path": "components/open-questions-flags/component.json",
+      "sha256": "dfdf710f2a70b88df8af02449f484f0aea853f07880fb8248fe2b78f8adf8f28",
+      "assets": [
+        {
+          "id": "open-questions-flags",
+          "path": "assets/open-questions-flags.png",
+          "sha256": "1f05b157fb7ef6edc2a277be9df47026ba462af3367dbc7ba332257786abd17d",
+          "mimeType": "image/png",
+          "byteLength": 11170,
+          "width": 960,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "points-numbered-rail",
+      "path": "components/points-numbered-rail/component.json",
+      "sha256": "26ab56c950f6e723ef28a8986f1141e03c7fadcdd1f8e00db74d4fb548dbe11c",
+      "assets": [
+        {
+          "id": "points-numbered-rail",
+          "path": "assets/points-numbered-rail.png",
+          "sha256": "ea1830662f27e057b33b73586a47d0f3d0710817e810b1a4afd4f59bac1da712",
+          "mimeType": "image/png",
+          "byteLength": 13652,
+          "width": 960,
+          "height": 600
+        }
+      ]
+    }
+  ]
+}
